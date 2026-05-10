@@ -1,0 +1,358 @@
+/* ================= TOP SECTION ================= */
+/* TOP SECTION */
+.about-top {
+  background: #0f3a5a;
+  padding: 100px 0;
+  color: white;
+}
+
+.top-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* IMAGE */
+.top-image {
+  position: relative;
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.top-image img {
+  width: 100%;
+  max-width: 520px;
+  border-radius: 12px;
+  position: relative;
+  z-index: 2;
+}
+
+/* SHAPES (IMPORTANT FIX) */
+.shape {
+  position: absolute;
+  z-index: 1;
+}
+/* BLUE SHAPE */
+.shape-blue {
+  width: 80px;
+  height: 80px;
+  background: #2e5f8a;
+  top: -25px;
+  left: -25px;
+}
+
+/* PURPLE SHAPE */
+.shape-purple {
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(135deg, #7a6ad8, #9f8cff);
+  bottom: -35px;
+  right: -35px;
+  border-radius: 12px;
+}
+
+/* TEXT */
+.top-text {
+  width: 50%;
+}
+
+.tag {
+  font-size: 14px;
+  color: #8fb9d6;
+  letter-spacing: 1px;
+}
+
+.top-text h1 {
+  font-size: 42px;
+  margin: 10px 0 20px;
+  line-height: 1.3;
+}
+
+.top-text p {
+  color: #cbd6df;
+  line-height: 1.7;
+  font-size: 16px;
+  max-width: 500px;
+}
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .top-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .top-image,
+  .top-text {
+    width: 100%;
+  }
+
+  .shape {
+    display: none;
+  }
+}
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.center {
+  text-align: center;
+}
+
+/* ================= HERO ================= */
+.about-hero {
+  background: #2e5f8a;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.about-hero h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.about-hero p {
+  color: #dfe6ee;
+  font-size: 16px;
+}
+
+/* ================= SECTIONS ================= */
+.about-section {
+  padding: 80px 0;
+}
+
+.grey {
+  background: #f5f5f5;
+}
+
+/* TITLES */
+.section-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #ff7a00;
+  margin: 10px auto 0;
+}
+
+.section-subtitle {
+  max-width: 700px;
+  margin: 10px auto;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* ================= GRID ================= */
+.two-col {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* ================= IMAGE ================= */
+.about-image img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* ================= CARD ================= */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* HIGHLIGHT CARD */
+.highlight {
+  border-left: 4px solid #ff7a00;
+}
+
+/* VALUES */
+.values .card {
+  text-align: center;
+  font-weight: 600;
+}
+
+/* SERVICE CARD */
+.service-card h4 {
+  margin-bottom: 10px;
+  color: #2e5f8a;
+}
+
+/* TEAM */
+.team-card {
+  text-align: center;
+  font-weight: 600;
+}
+
+/* ================= INDUSTRY ================= */
+.industry {
+  background: #2e5f8a;
+  color: white;
+  padding: 80px 0;
+}
+
+.industry-text h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.industry-text p {
+  color: #dfe6ee;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* IMAGE STACK */
+.image-stack {
+  position: relative;
+}
+
+.image-stack .main {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.image-stack .small {
+  position: absolute;
+  bottom: -40px;
+  left: -50px;
+  width: 220px;
+  border-radius: 10px;
+  border: 5px solid white;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* ================= BUTTON ================= */
+.btn-orange {
+  background: #ff7a00;
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.btn-orange:hover {
+  background: #e86d00;
+}
+
+/* ================= STATS ================= */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  background: #222;
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.stat-box h3 {
+  color: #ff7a00;
+  font-size: 28px;
+}
+
+.stat-box p {
+  margin-top: 5px;
+  color: #ccc;
+}
+
+/* ================= CTA ================= */
+.cta {
+  text-align: center;
+  padding: 80px 20px;
+  background: #2e5f8a;
+  color: white;
+}
+
+.cta h2 {
+  font-size: 28px;
+}
+
+.cta p {
+  margin: 10px 0 20px;
+  color: #dfe6ee;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+
+  .two-col {
+    flex-direction: column;
+  }
+
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .image-stack .small {
+    position: static;
+    margin-top: 15px;
+    width: 100%;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+}
+
+
+@media(max-width:768px){
+
+  .top-flex{
+    flex-direction:column;
+  }
+
+  .top-text{
+    text-align:center;
+  }
+
+}

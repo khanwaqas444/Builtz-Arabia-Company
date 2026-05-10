@@ -1,0 +1,308 @@
+/* ================= GLOBAL ================= */
+a {
+  text-decoration: none;
+}
+
+/* ================= HERO ================= */
+.hero {
+  position: relative;
+  height: 90vh;
+  min-height: 500px;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url('/assets/industrial.jpg') no-repeat center center;
+  background-size: cover;
+  z-index: 1;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(46, 95, 138, 0.75);
+  z-index: 2;
+}
+
+.overlay {
+  position: relative;
+  z-index: 3;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.overlay h1 {
+  color: white;
+  font-size: 48px;
+  font-weight: 700;
+  max-width: 900px;
+}
+
+.overlay p {
+  color: #e0e0e0;
+  margin-top: 15px;
+  max-width: 700px;
+}
+
+/* BUTTONS */
+.buttons {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+}
+
+.btn-orange {
+  background: #ff7a00;
+  color: white;
+  padding: 12px 28px;
+  font-weight: 600;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.btn-orange:hover {
+  background: #e66a00;
+}
+
+.btn-blue {
+  background: #4a648f;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 4px;
+}
+
+/* ================= FEATURE CARDS ================= */
+.feature-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: -80px;
+  position: relative;
+  z-index: 5;
+}
+
+.feature-cards .card {
+  background: #f5f5f5;
+  padding: 35px 25px;
+  width: 320px;
+  text-align: center;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  transition: 0.3s;
+}
+
+.feature-cards .card:nth-child(2) {
+  transform: translateY(-12px);
+}
+
+.feature-cards .card:hover {
+  background: #4a648f;
+  transform: translateY(-8px);
+}
+
+.feature-cards .card:hover h3,
+.feature-cards .card:hover .icon {
+  color: white;
+}
+
+.feature-cards .card:hover p {
+  color: #e0e0e0;
+}
+
+.icon {
+  font-size: 30px;
+  color: #2e5f8a;
+}
+
+/* ================= INDUSTRY ================= */
+.industry {
+  display: flex;
+  justify-content: space-between;
+  background: #2e5f8a;
+  color: white;
+  padding: 80px;
+}
+
+.industry button,
+.industry a {
+  background: #ff7a00;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 4px;
+}
+
+.industry .right {
+  width: 45%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.industry .right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ================= SERVICES ================= */
+.services {
+  background: #f5f5f5;
+  padding: 70px 50px;
+  text-align: center;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 350px);
+  justify-content: center; /* center align */
+  gap: 50px;
+}
+
+.service-card {
+  width: 350px;          /* patla card */
+  min-height: 450px;     /* thoda lamba */
+  background: #fff;
+
+  border-radius: 14px;
+  overflow: hidden;
+
+  box-shadow:
+    0 8px 20px rgba(0,0,0,0.08),
+    0 18px 40px rgba(0,0,0,0.12);
+
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-card img {
+  width: 100%;
+  height: 160px;   /* 🔥 image chhoti = card slim dikhega */
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 18px;
+}
+
+.card-body h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.card-body p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* READ MORE */
+.read-btn {
+  color: #ff7a00;
+  font-weight: 600;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* VIEW ALL SERVICES BUTTON */
+.view-btn {
+  margin-top: 30px;
+  background: #ff7a00;
+  color: white;
+  padding: 12px 30px;
+  display: inline-block;
+  border-radius: 4px;
+}
+
+.view-btn:hover {
+  background: #e66a00;
+}
+
+/* ================= STATS ================= */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  background: #222;
+  color: white;
+  padding: 40px;
+}
+
+/* ================= CTA ================= */
+.cta {
+  text-align: center;
+  padding: 60px;
+  background: #2e5f8a;
+  color: white;
+}
+
+.cta a {
+  display: inline-block;
+  margin-top: 20px;
+  background: #ff7a00;
+  padding: 12px 25px;
+  color: white;
+  border-radius: 4px;
+}
+
+
+/* SERVICES / FEATURE CARDS */
+
+.service-grid{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.service-card{
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* IMAGE */
+
+.service-card img{
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 992px){
+
+  .service-grid{
+    grid-template-columns: repeat(2,1fr);
+  }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px){
+
+  .service-grid{
+    grid-template-columns: 1fr;
+  }
+
+  .service-card img{
+    height: 200px;
+  }
+
+}

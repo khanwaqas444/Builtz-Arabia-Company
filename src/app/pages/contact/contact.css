@@ -1,0 +1,155 @@
+/* CONTACT SECTION */
+.contact-container {
+  padding: 80px 8%;
+  background: #f8f9fc;
+  min-height: 70vh;
+}
+
+/* HEADING */
+.contact-container h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #123d63;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+/* MAIN BOX */
+.contact-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px;
+  background: white;
+  padding: 50px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* LEFT SIDE */
+.left {
+  width: 38%;
+}
+
+.left h3 {
+  font-size: 32px;
+  color: #123d63;
+  margin-bottom: 20px;
+}
+
+.left p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 18px;
+}
+
+/* RIGHT SIDE */
+.right {
+  width: 62%;
+}
+
+/* FORM */
+.right form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* INPUTS */
+.right input,
+.right textarea {
+  width: 100%;
+  padding: 16px 18px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+  background: #fafafa;
+}
+
+/* FOCUS EFFECT */
+.right input:focus,
+.right textarea:focus {
+  border-color: #ff7a00;
+  box-shadow: 0 0 8px rgba(255,122,0,0.2);
+  background: white;
+}
+
+/* TEXTAREA */
+.right textarea {
+  height: 150px;
+  resize: none;
+}
+
+/* BUTTON */
+.right button {
+  background: #ff7a00;
+  color: white;
+  padding: 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+.right button:hover {
+  background: #e66d00;
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+
+  .contact-box {
+    flex-direction: column;
+    padding: 30px;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+  }
+
+  .contact-container h1 {
+    font-size: 38px;
+  }
+
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  .contact-container {
+    padding: 50px 20px;
+  }
+
+  .contact-container h1 {
+    font-size: 32px;
+    margin-bottom: 35px;
+  }
+
+  .left h3 {
+    font-size: 26px;
+  }
+
+  .left p {
+    font-size: 15px;
+  }
+
+  .right input,
+  .right textarea {
+    font-size: 14px;
+    padding: 14px;
+  }
+
+  .right button {
+    width: 100%;
+    font-size: 15px;
+  }
+
+}
